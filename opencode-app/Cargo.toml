@@ -1,0 +1,190 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/infinite-core",
+    "crates/infinite-tokens",
+    "packages/core/src/plugin/provider/rust/deepai-machine-rs",
+    "packages/desktop/apps/desktop",
+    "packages/desktop/apps/desktop-library",
+    "packages/desktop/apps/desktop-thin",
+    "packages/desktop/apps/installer",
+    "packages/desktop/apps/web",
+    "packages/desktop/features/annotations",
+    "packages/desktop/features/composer-input",
+    "packages/desktop/features/connect",
+    "packages/desktop/features/dictation",
+    "packages/desktop/features/egg",
+    "packages/desktop/features/files",
+    "packages/desktop/features/find",
+    "packages/desktop/features/history",
+    "packages/desktop/features/inbox",
+    "packages/desktop/features/infinite",
+    "packages/desktop/features/mcp",
+    "packages/desktop/features/mentions",
+    "packages/desktop/features/narrow",
+    "packages/desktop/features/notifications",
+    "packages/desktop/features/office",
+    "packages/desktop/features/open-in",
+    "packages/desktop/features/panels",
+    "packages/desktop/features/projects",
+    "packages/desktop/features/restore",
+    "packages/desktop/features/review",
+    "packages/desktop/features/session-menu",
+    "packages/desktop/features/settings",
+    "packages/desktop/features/subagents",
+    "packages/desktop/features/switcher",
+    "packages/desktop/features/terminal-surface",
+    "packages/desktop/features/timeline-extras",
+    "packages/desktop/features/tips",
+    "packages/desktop/features/updater",
+    "packages/desktop/features/workspace-tools",
+    "packages/desktop/crates/authenticode",
+    "packages/desktop/crates/browser-extensions",
+    "packages/desktop/crates/browser-pane",
+    "packages/desktop/crates/browser-policy",
+    "packages/desktop/crates/harness-log",
+    "packages/desktop/crates/hex-client",
+    "packages/desktop/crates/net-trust",
+    "packages/desktop/crates/office-protocol",
+    "packages/desktop/crates/opencode-code-view",
+    "packages/desktop/crates/opencode-i18n",
+    "packages/desktop/crates/opencode-kernel",
+    "packages/desktop/crates/opencode-kit",
+    "packages/desktop/crates/opencode-platform",
+    "packages/desktop/crates/opencode-plugin-runtime",
+    "packages/desktop/crates/opencode-plugin-spec",
+    "packages/desktop/crates/opencode-runtime",
+    "packages/desktop/crates/opencode-search",
+    "packages/desktop/crates/opencode-servers",
+    "packages/desktop/crates/opencode-storage",
+    "packages/desktop/crates/opencode-ui",
+    "packages/desktop/crates/otlp-lite",
+    "packages/desktop/crates/project-icon",
+    "packages/desktop/crates/rune-drive",
+    "packages/desktop/crates/rune-parts",
+    "packages/desktop/crates/session-view",
+    "packages/desktop/crates/tar-zst",
+    "packages/desktop/crates/terminal",
+    "packages/desktop/crates/update-delta",
+    "packages/desktop/crates/ureq-web",
+    "packages/desktop/crates/win-install",
+]
+exclude = [
+    "packages/desktop/apps/browser-engine",
+    "packages/desktop/apps/office-engine",
+    "packages/desktop/crates/office-preview",
+    "packages/desktop/tools/terminal-wasm",
+    "crates/rune-portable",
+]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2", default-features = false, features = ["animated", "cpu-boot", "desktop-shell", "devtools", "hunspell", "json", "layer-effects", "media", "partial-damage", "retained-paint", "text-edit", "text-full", "uber-shaders", "virtual-list"] }
+rune-core = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2", default-features = false }
+rune-deflate = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2", default-features = false }
+rune-json = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-markdown = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-text = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2", default-features = false, features = ["text-full"] }
+rune-kit = { package = "rune-kit-core", git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-theme-opencode = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-i18n = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+procwatch = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-knobs = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-mac = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-notify = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-perf-monitor = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2", features = ["ui"] }
+rune-register = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-psychoscript = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2" }
+rune-update = { git = "https://github.com/anomalyco/rune", rev = "6c45abd088ebae4649d0527bfba10c85974133b2", default-features = false }
+base64 = "0.23"
+polling = "3.11"
+rustc-hash = "2"
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth", "raw_value"] }
+ureq = { version = "3.4", default-features = false }
+url = "2"
+
+[patch.crates-io]
+libmimalloc-sys = { path = "packages/desktop/vendor/libmimalloc-sys" }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.build-override]
+opt-level = 2
+debug = false
+
+[profile.dev.package."*"]
+debug = false
+opt-level = 2
+
+[profile.dev.package.project-icon]
+opt-level = 3
+[profile.dev.package.rune]
+opt-level = 3
+[profile.dev.package.rune-paint]
+opt-level = 3
+[profile.dev.package.rune-text]
+opt-level = 3
+[profile.dev.package.rune-image]
+opt-level = 3
+[profile.dev.package.flate2]
+opt-level = 3
+[profile.dev.package.crc32fast]
+opt-level = 3
+[profile.dev.package.opencode-search]
+opt-level = 3
+[profile.dev.package.memchr]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 16
+incremental = false
+
+[profile.release-fat]
+inherits = "release"
+lto = "fat"
+codegen-units = 1
+
+[profile.release-quick]
+inherits = "release"
+lto = false
+codegen-units = 16
+
+[profile.dev-fast]
+inherits = "dev"
+debug = 0
+codegen-units = 64
+
+[profile.dev-fast.package.rune]
+opt-level = 2
+
+[profile.release-thin]
+inherits = "release"
+lto = "thin"
+codegen-units = 4
+
+[profile.perf]
+inherits = "release-quick"
+incremental = false
+debug = 1
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+unsafe_code = "warn"
+
+[workspace.lints.clippy]
+await_holding_lock = "deny"
+await_holding_refcell_ref = "deny"
+dbg_macro = "deny"
+disallowed_types = "deny"
+expect_used = "warn"
+todo = "warn"
+unwrap_used = "warn"
+let_underscore_must_use = "warn"
+disallowed_methods = "warn"
+undocumented_unsafe_blocks = "warn"

@@ -1,0 +1,8 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-infinite"
+name = "OpenCode Infinite"
+version = "0.6.1"
+contract = "1.21"
+entry = "init.js"
+description = "OpenCode Infinite: connection modes, auto-rotate, Auto JB, providers and personalization on top of the bundled full engine"
+capabilities = ["network", "process", "server-write"]
